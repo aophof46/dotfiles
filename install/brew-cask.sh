@@ -41,6 +41,7 @@ apps=(
     htop
     iterm2
     librsvg
+    vladkens/tap/macmon # https://terminaltrove.com/macmon/
     mole # https://github.com/tw93/Mole
     nmap
     obsidian
