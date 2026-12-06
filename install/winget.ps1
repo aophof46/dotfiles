@@ -32,7 +32,7 @@ $apps = @(
     [pscustomobject]@{id="microsoft.windowsterminal";use="all";name="Microsoft Windows Terminal"},
     [pscustomobject]@{id="Microsoft.VisualStudioCode";use="all";name="Microsoft VSCode"},
     [pscustomobject]@{id="Microsoft.BingWallpaper";use="all";name="Microsoft Bing Wallpaper"},
-    [pscustomobject]@{id="Microsoft.DotNet.DesktopRuntime.10";use="all";name=".Net 10 Desktop Runtime"}
+    [pscustomobject]@{id="Microsoft.DotNet.DesktopRuntime.10";use="all";name=".Net 10 Desktop Runtime"},
     [pscustomobject]@{id="Mozilla.Firefox";use="all";name="Mozilla Firefox"},
     [pscustomobject]@{id="valve.steam";use="home";name="Valve Steam"},
     [pscustomobject]@{id="slacktechnologies.slack";use="all";name="Slack"},
